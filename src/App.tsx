@@ -4,10 +4,16 @@ import WhyBAGR from './components/WhyBAGR';
 import WhyNow from './components/WhyNow';
 import WhyUs from './components/WhyUs';
 import WhatsInItForMe from './components/WhatsInItForMe';
+import MobileWhyBAGR from './components/MobileWhyBAGR';
+import MobileWhyNow from './components/MobileWhyNow';
+import MobileWhyUs from './components/MobileWhyUs';
+import MobileWhatsInItForMe from './components/MobileWhatsInItForMe';
+import useMobile from './hooks/useMobile';
 
 function App() {
   const [email, setEmail] = useState('');
   const [errorMessage, setErrorMessage] = useState('');
+  const isMobile = useMobile();
 
   const handleEmailChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setEmail(e.target.value);
@@ -91,7 +97,7 @@ function App() {
         </section>
 
         {/* Why BAGR Section */}
-        <WhyBAGR />
+        {isMobile ? <MobileWhyBAGR /> : <WhyBAGR />}
 
         {/* Yellow Section */}
         <section className="yellow-section">
@@ -114,7 +120,7 @@ function App() {
         </section>
 
         {/* Why Now Section */}
-        <WhyNow />
+        {isMobile ? <MobileWhyNow /> : <WhyNow />}
 
         {/* Second Yellow Section */}
         <section className="yellow-section-2">
@@ -137,7 +143,7 @@ function App() {
         </section>
 
         {/* Why Us Section */}
-        <WhyUs />
+        {isMobile ? <MobileWhyUs /> : <WhyUs />}
 
         {/* Third Yellow Section */}
         <section className="yellow-section-3">
@@ -160,7 +166,7 @@ function App() {
         </section>
 
         {/* What's In It For Me Section */}
-        <WhatsInItForMe />
+        {isMobile ? <MobileWhatsInItForMe /> : <WhatsInItForMe />}
 
         {/* Final White Section */}
         <section className="white-section">

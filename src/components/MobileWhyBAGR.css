@@ -1,0 +1,120 @@
+/* Mobile Why BAGR Section */
+.mobile-why-bagr-section {
+  background-color: #000000 !important;
+  padding: 40px 20px !important;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.mobile-container {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.mobile-section-heading {
+  text-align: left;
+  margin-bottom: 30px;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.mobile-section-heading span {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 28px;
+  font-weight: 800;
+  color: #FFFFFF;
+  text-decoration: none;
+  position: relative;
+  display: block;
+  margin-bottom: 20px;
+  -webkit-text-stroke: 1px #FFFFFF;
+  text-stroke: 1px #FFFFFF;
+}
+
+.mobile-section-heading span::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 90%;
+  height: 1px;
+  background-color: #FFFFFF;
+}
+
+.mobile-section-divider {
+  display: none;
+}
+
+.mobile-content-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.mobile-content-text {
+  width: 100%;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.mobile-content-heading {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 20px;
+  font-weight: 400;
+  color: #FFFFFF;
+  margin-bottom: 20px;
+  margin-top: 0;
+}
+
+.mobile-content-description {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 16px;
+  color: #FFFFFF;
+  line-height: 1.4;
+}
+
+.mobile-content-description p {
+  margin: 0 0 8px 0;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.mobile-content-description strong {
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.mobile-content-image {
+  width: 100%;
+  text-align: center;
+  font-family: 'Poppins', sans-serif !important;
+  margin-top: 20px;
+}
+
+.mobile-app-image {
+  width: 80%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Mobile specific adjustments */
+@media (max-width: 480px) {
+  .mobile-why-bagr-section {
+    padding: 30px 15px !important;
+  }
+  
+  .mobile-section-heading span {
+    font-size: 24px;
+  }
+  
+  .mobile-content-heading {
+    font-size: 18px;
+  }
+  
+  .mobile-content-description {
+    font-size: 14px;
+  }
+  
+  .mobile-app-image {
+    width: 90%;
+    max-width: 250px;
+  }
+}

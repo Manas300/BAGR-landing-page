@@ -62,14 +62,40 @@ body {
   text-transform: none;
   letter-spacing: normal;
   transition: all 0.3s ease;
+  padding: 8px 0;
+  position: relative;
 }
 
 .nav-link:hover {
   opacity: 0.8;
 }
 
+.nav-link:hover::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #FFFFFF;
+  transform: scaleX(0.5);
+  transition: transform 0.3s ease;
+}
+
 .nav-link.active {
-  text-decoration: underline;
+  text-decoration: none;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #FFFFFF;
+  transform: scaleX(1);
+  transition: transform 0.3s ease;
 }
 
 /* Responsive font sizes */
@@ -613,6 +639,135 @@ body {
   max-width: 800px;
   margin-left: auto;
   margin-right: auto;
+}
+
+/* Mobile-specific improvements */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 40px 20px;
+    min-height: 50vh;
+  }
+  
+  .main-headline {
+    font-size: 60px;
+    margin-bottom: 20px;
+  }
+  
+  .sub-headline-1 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  
+  .sub-headline-2 {
+    font-size: 16px;
+  }
+  
+  .purple-section {
+    padding: 40px 20px;
+    height: auto;
+    min-height: 40vh;
+  }
+  
+  .purple-headline {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .purple-description {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+  
+  .email-section {
+    flex-direction: column;
+    gap: 15px;
+    align-items: stretch;
+  }
+  
+  .email-input {
+    min-width: auto;
+    width: 100%;
+  }
+  
+  .cta-button {
+    width: 100%;
+  }
+  
+  .yellow-section,
+  .yellow-section-2,
+  .yellow-section-3 {
+    padding: 30px 15px;
+    height: auto;
+    min-height: 35vh;
+  }
+  
+  .yellow-top-section,
+  .yellow-top-section-2,
+  .yellow-top-section-3 {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  
+  .yellow-headline,
+  .yellow-headline-2,
+  .yellow-headline-3 {
+    font-size: 20px;
+    text-align: center;
+  }
+  
+  .yellow-description,
+  .yellow-description-2,
+  .yellow-description-3 {
+    font-size: 16px;
+  }
+  
+  .yellow-email-section,
+  .yellow-email-section-2,
+  .yellow-email-section-3 {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+  
+  .yellow-email-input,
+  .yellow-email-input-2,
+  .yellow-email-input-3 {
+    min-width: auto;
+    width: 100%;
+  }
+  
+  .white-section {
+    padding: 30px 15px;
+    height: auto;
+    min-height: 35vh;
+  }
+  
+  .white-top-section {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  
+  .white-headline {
+    font-size: 20px;
+    text-align: center;
+  }
+  
+  .white-description {
+    font-size: 16px;
+  }
+  
+  .white-email-section {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+  
+  .white-email-input {
+    min-width: auto;
+    width: 100%;
+  }
 }
 
 /* Responsive Design */
