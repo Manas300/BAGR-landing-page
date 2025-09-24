@@ -1,0 +1,168 @@
+/* What's In It For Me Section */
+.whats-in-it-for-me-section {
+  background-color: #000000 !important;
+  padding: 80px 20px 80px 300px !important;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+/* Force override with more specific selector */
+.App .whats-in-it-for-me-section {
+  padding: 80px 200px 80px 230px !important;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-heading {
+  text-align: left;
+  margin-bottom: 60px;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.section-heading span {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 45px;
+  font-weight: 800;
+  color: #FFFFFF;
+  text-decoration: none;
+  position: relative;
+  display: block;
+  margin-bottom: 40px;
+  -webkit-text-stroke: 1px #FFFFFF;
+  text-stroke: 1px #FFFFFF;
+}
+
+.section-heading span::after {
+  content: '';
+  position: absolute;
+  bottom: -18px;
+  left: 0;
+  width: 95%;
+  height: 1px;
+  background-color: #FFFFFF;
+}
+
+.section-divider {
+  display: none;
+}
+
+.whats-in-it-for-me-content-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.whats-in-it-for-me-content-text {
+  width: 100%;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.whats-in-it-for-me-content-heading {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 32px;
+  font-weight: 400;
+  color: #FFFFFF;
+  margin-bottom: 30px;
+  margin-top: 0;
+}
+
+.whats-in-it-for-me-content-description {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 21px;
+  color: #FFFFFF;
+  line-height: 1.2;
+}
+
+.whats-in-it-for-me-content-description p {
+  margin: 0 0 4px 0;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+
+.whats-in-it-for-me-content-description strong {
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.whats-in-it-for-me-content-image {
+  flex-shrink: 0;
+  text-align: right;
+  font-family: 'Poppins', sans-serif !important;
+  margin-top: -230px;
+  margin-right: 70px;
+}
+
+.whats-in-it-for-me-app-image {
+  max-width: 30%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Responsive Design for What's In It For Me Section */
+@media (max-width: 1024px) {
+  .section-heading span {
+    font-size: 40px;
+  }
+  
+  .whats-in-it-for-me-content-heading {
+    font-size: 28px;
+  }
+  
+  .whats-in-it-for-me-content-description {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .whats-in-it-for-me-section {
+    padding: 60px 60px;
+  }
+  
+  .section-heading {
+    text-align: left;
+  }
+  
+  .section-heading span {
+    font-size: 32px;
+  }
+  
+  .whats-in-it-for-me-content-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .whats-in-it-for-me-content-text {
+    padding-right: 0;
+  }
+  
+  .whats-in-it-for-me-content-heading {
+    font-size: 24px;
+  }
+  
+  .whats-in-it-for-me-content-description {
+    font-size: 16px;
+  }
+  
+}
+
+@media (max-width: 480px) {
+  .whats-in-it-for-me-section {
+    padding: 40px 40px;
+  }
+  
+  .section-heading span {
+    font-size: 28px;
+  }
+  
+  .whats-in-it-for-me-content-heading {
+    font-size: 20px;
+  }
+  
+  .whats-in-it-for-me-content-description {
+    font-size: 14px;
+  }
+  
+}
