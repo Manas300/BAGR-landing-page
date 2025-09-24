@@ -36,6 +36,16 @@ function App() {
       alert('Email submitted successfully!');
     }
   };
+
+  const scrollToSection = (sectionId: string) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ 
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  };
   return (
     <div className="App">
       {/* Navigation Bar */}
@@ -43,19 +53,19 @@ function App() {
         <div className="nav-container">
           <ul className="nav-list">
             <li className="nav-item">
-              <a href="#" className="nav-link active">Home</a>
+              <a href="#" className="nav-link active" onClick={(e) => { e.preventDefault(); scrollToSection('hero'); }}>Home</a>
             </li>
             <li className="nav-item">
-              <a href="#" className="nav-link">Why BAGR</a>
+              <a href="#" className="nav-link" onClick={(e) => { e.preventDefault(); scrollToSection('why-bagr'); }}>Why BAGR</a>
             </li>
             <li className="nav-item">
-              <a href="#" className="nav-link">Why Now</a>
+              <a href="#" className="nav-link" onClick={(e) => { e.preventDefault(); scrollToSection('why-now'); }}>Why Now</a>
             </li>
             <li className="nav-item">
-              <a href="#" className="nav-link">Why Us</a>
+              <a href="#" className="nav-link" onClick={(e) => { e.preventDefault(); scrollToSection('why-us'); }}>Why Us</a>
             </li>
             <li className="nav-item">
-              <a href="#" className="nav-link">What's In It For Me</a>
+              <a href="#" className="nav-link" onClick={(e) => { e.preventDefault(); scrollToSection('whats-in-it'); }}>What's In It For Me</a>
             </li>
           </ul>
         </div>
@@ -64,7 +74,7 @@ function App() {
       {/* Main Content */}
       <div className="main-content">
         {/* Hero Section */}
-        <section className="hero-section">
+        <section id="hero" className="hero-section">
           <h1 className="main-headline">BAGR</h1>
           <div className="sub-headline-container">
             <p className="sub-headline-1">
@@ -97,7 +107,9 @@ function App() {
         </section>
 
         {/* Why BAGR Section */}
-        {isMobile ? <MobileWhyBAGR /> : <WhyBAGR />}
+        <div id="why-bagr">
+          {isMobile ? <MobileWhyBAGR /> : <WhyBAGR />}
+        </div>
 
         {/* Yellow Section */}
         <section className="yellow-section">
@@ -120,7 +132,9 @@ function App() {
         </section>
 
         {/* Why Now Section */}
-        {isMobile ? <MobileWhyNow /> : <WhyNow />}
+        <div id="why-now">
+          {isMobile ? <MobileWhyNow /> : <WhyNow />}
+        </div>
 
         {/* Second Yellow Section */}
         <section className="yellow-section-2">
@@ -143,7 +157,9 @@ function App() {
         </section>
 
         {/* Why Us Section */}
-        {isMobile ? <MobileWhyUs /> : <WhyUs />}
+        <div id="why-us">
+          {isMobile ? <MobileWhyUs /> : <WhyUs />}
+        </div>
 
         {/* Third Yellow Section */}
         <section className="yellow-section-3">
@@ -166,7 +182,9 @@ function App() {
         </section>
 
         {/* What's In It For Me Section */}
-        {isMobile ? <MobileWhatsInItForMe /> : <WhatsInItForMe />}
+        <div id="whats-in-it">
+          {isMobile ? <MobileWhatsInItForMe /> : <WhatsInItForMe />}
+        </div>
 
         {/* Final White Section */}
         <section className="white-section">
