@@ -126,7 +126,7 @@ function App() {
               </form>
             </div>
             <p className="yellow-description">
-              drop ur email for secrets, ultrarare beta access, n a chance to win 33% off/mo._first 1,200 producers only
+              drop ur email to start eatin good, unlock beta access, n manifest 33% off/mo. _first 1,200 producers only
             </p>
           </div>
         </section>
@@ -176,7 +176,7 @@ function App() {
               </form>
             </div>
             <p className="yellow-description-3">
-              drop ur email to prove u not a chad, get beta access, n deebo 33% off/mo. _first 1,200 producers only
+              drop ur email to prove u not a chad, get beta access, n deebo  <br />  33% off/mo. _first 1,200 producers only
             </p>
           </div>
         </section>

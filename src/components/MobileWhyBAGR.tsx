@@ -30,3 +30,4 @@ const MobileWhyBAGR: React.FC = () => {
 };
 
 export default MobileWhyBAGR;
+
