@@ -20,7 +20,7 @@ function App() {
     setErrorMessage(''); // Clear error when user types
   };
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     
     // Simple email validation
@@ -28,12 +28,34 @@ function App() {
     
     if (!email) {
       setErrorMessage('Please enter a valid email address.');
+      return;
     } else if (!emailRegex.test(email)) {
       setErrorMessage('Please enter a valid email address.');
-    } else {
-      setErrorMessage('');
-      // Here you would typically send the email to your backend
-      alert('Email submitted successfully!');
+      return;
+    }
+
+    setErrorMessage('');
+    
+    try {
+      const response = await fetch('http://localhost:8080/api/v1/newsletter/subscribe', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ email }),
+      });
+
+      const data = await response.json();
+
+      if (response.ok) {
+        alert(data.message || 'Welcome to the BAGЯ community! Check your email for our exclusive message.');
+        setEmail(''); // Clear the email field
+      } else {
+        setErrorMessage(data.message || 'Something went wrong. Please try again.');
+      }
+    } catch (error) {
+      console.error('Error submitting email:', error);
+      setErrorMessage('Network error. Please check your connection and try again.');
     }
   };
 
@@ -56,7 +78,7 @@ function App() {
               <a href="#" className="nav-link active" onClick={(e) => { e.preventDefault(); scrollToSection('hero'); }}>Home</a>
             </li>
             <li className="nav-item">
-              <a href="#" className="nav-link" onClick={(e) => { e.preventDefault(); scrollToSection('why-bagr'); }}>Why BAGR</a>
+              <a href="#" className="nav-link" onClick={(e) => { e.preventDefault(); scrollToSection('why-bagr'); }}>Why BAGЯ</a>
             </li>
             <li className="nav-item">
               <a href="#" className="nav-link" onClick={(e) => { e.preventDefault(); scrollToSection('why-now'); }}>Why Now</a>
@@ -75,7 +97,7 @@ function App() {
       <div className="main-content">
         {/* Hero Section */}
         <section id="hero" className="hero-section">
-          <h1 className="main-headline">BAGR</h1>
+          <h1 className="main-headline">BAG<span className="spinning-r">Я</span></h1>
           <div className="sub-headline-container">
             <p className="sub-headline-1">
               <span><strong className="bold-text">bid </strong>live &nbsp;&nbsp;x<strong className="bold-text"> &nbsp;&nbsp;shop </strong>live &nbsp;&nbsp;x &nbsp;&nbsp;<strong className="bold-text">bank </strong>live&nbsp;</span>
@@ -106,7 +128,7 @@ function App() {
           )}
         </section>
 
-        {/* Why BAGR Section */}
+        {/* Why BAGЯ Section */}
         <div id="why-bagr">
           {isMobile ? <MobileWhyBAGR /> : <WhyBAGR />}
         </div>
@@ -116,11 +138,13 @@ function App() {
           <div className="yellow-container">
             <div className="yellow-top-section">
               <h3 className="yellow-headline">👉vst wishlist lookin like a whole meal?</h3>
-              <form className="yellow-email-section">
+              <form className="yellow-email-section" onSubmit={handleSubmit}>
                 <input 
                   type="email" 
                   placeholder="Email" 
                   className="yellow-email-input" 
+                  value={email}
+                  onChange={handleEmailChange}
                 />
                 <button type="submit" className="yellow-cta-button">UNLOCK</button>
               </form>
@@ -141,11 +165,13 @@ function App() {
           <div className="yellow-container-2">
             <div className="yellow-top-section-2">
               <h3 className="yellow-headline-2">👉bro still beggin for free beats?</h3>
-              <form className="yellow-email-section-2">
+              <form className="yellow-email-section-2" onSubmit={handleSubmit}>
                 <input 
                   type="email" 
                   placeholder="Email" 
                   className="yellow-email-input-2" 
+                  value={email}
+                  onChange={handleEmailChange}
                 />
                 <button type="submit" className="yellow-cta-button-2">NO BRO</button>
               </form>
@@ -166,11 +192,13 @@ function App() {
           <div className="yellow-container-3">
             <div className="yellow-top-section-3">
               <h3 className="yellow-headline-3">bae bored of nuggs n dollar menu?</h3>
-              <form className="yellow-email-section-3">
+              <form className="yellow-email-section-3" onSubmit={handleSubmit}>
                 <input 
                   type="email" 
                   placeholder="Email" 
                   className="yellow-email-input-3" 
+                  value={email}
+                  onChange={handleEmailChange}
                 />
                 <button type="submit" className="yellow-cta-button-3">G.O.A.T.</button>
               </form>
@@ -191,11 +219,13 @@ function App() {
           <div className="white-container">
             <div className="white-top-section">
               <h3 className="white-headline">momma said no more Ls... so take this W</h3>
-              <form className="white-email-section">
+              <form className="white-email-section" onSubmit={handleSubmit}>
                 <input 
                   type="email" 
                   placeholder="Email" 
                   className="white-email-input" 
+                  value={email}
+                  onChange={handleEmailChange}
                 />
                 <button type="submit" className="white-cta-button">DUBS</button>
               </form>
