@@ -58,7 +58,7 @@ body {
   text-decoration: none;
   font-family: 'Poppins', arial, sans-serif;
   font-weight: 400;
-  font-size: 16px;
+  font-size: 18px;
   text-transform: none;
   letter-spacing: normal;
   transition: all 0.3s ease;
@@ -101,19 +101,19 @@ body {
 /* Responsive font sizes */
 @media (min-width: 768px) {
   .nav-link {
-    font-size: 16px;
+    font-size: 20px;
   }
 }
 
 @media (min-width: 1024px) {
   .nav-link {
-    font-size: 16px;
+    font-size: 20px;
   }
 }
 
 @media (min-width: 1280px) {
   .nav-link {
-    font-size: 16px;
+    font-size: 20px;
   }
 }
 
@@ -145,27 +145,22 @@ body {
   line-height: 0.9;
 }
 
+/* Letter A spacing fix */
+.letter-a {
+  letter-spacing: -8px;
+}
+
+/* Letter G spacing fix */
+.letter-g {
+  letter-spacing: -6px;
+}
+
 /* Spinning R Animation */
 .spinning-r {
   display: inline-block;
-  animation: spinAndTilt 2s ease-in-out;
-  transform-origin: center;
-  transform: rotateZ(15deg);
   font-family: 'Poppins', sans-serif !important;
   font-weight: 900 !important;
   font-style: normal !important;
-  color: #FF0000;
-  text-shadow: 
-    3px 3px 0px #8B0000,
-    6px 6px 0px #660000,
-    9px 9px 0px #330000,
-    12px 12px 0px #000000;
-  filter: drop-shadow(4px 4px 8px rgba(0,0,0,0.7));
-  position: relative;
-  margin-left: 10px;
-  margin-right: 20px;
-  animation: spinAndTilt 2s ease-in-out, sprayPaint 3s ease-in-out;
-  letter-spacing: 2px;
 }
 
 @keyframes sprayPaint {
@@ -239,7 +234,7 @@ body {
 }
 
 .sub-headline-1 {
-  font-size: 26px;
+  font-size: 38px;
   font-weight: 400;
   color: #FFFFFF;
   margin: 0;
@@ -251,7 +246,7 @@ body {
 }
 
 .sub-headline-2 {
-  font-size: 26px;
+  font-size: 32px;
   font-weight: 400;
   color: #FFFFFF;
   line-height: 1.4;
@@ -307,7 +302,7 @@ body {
   background-color: transparent;
   color: #FFFFFF;
   font-family: 'Poppins', sans-serif !important;
-  font-size: 16px;
+  font-size: 20px;
   border-radius: 4px;
   min-width: 500px;
 }
@@ -329,7 +324,7 @@ body {
   color: rgb(125, 63, 255);
   border: none;
   font-family: 'Poppins', sans-serif !important;
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 700;
   text-transform: uppercase;
   border-radius: 50px;
@@ -398,7 +393,7 @@ body {
   background-color: #FFD600;
   color: #000000;
   font-family: 'Poppins', sans-serif;
-  font-size: 16px;
+  font-size: 20px;
   border-radius: 4px;
   min-width: 300px;
 }
@@ -420,7 +415,7 @@ body {
   color: #FFFFFF;
   border: none;
   font-family: 'Poppins', sans-serif;
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 700;
   text-transform: uppercase;
   border-radius: 50px;
@@ -493,7 +488,7 @@ body {
   background-color: transparent; /* Transparent background */
   color: #FFFFFF; /* White text */
   font-family: 'Poppins', sans-serif;
-  font-size: 16px;
+  font-size: 20px;
   border-radius: 4px;
   min-width: 300px;
 }
@@ -515,7 +510,7 @@ body {
   color: #000000; /* Black text */
   border: none;
   font-family: 'Poppins', sans-serif;
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 700;
   text-transform: uppercase;
   border-radius: 50px;
@@ -588,7 +583,7 @@ body {
   background-color: rgb(0, 255, 133); /* Lime green */
   color: #000000;
   font-family: 'Poppins', sans-serif;
-  font-size: 16px;
+  font-size: 20px;
   border-radius: 4px;
   min-width: 300px;
 }
@@ -610,7 +605,7 @@ body {
   color: #FFFFFF;
   border: none;
   font-family: 'Poppins', sans-serif;
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 700;
   text-transform: uppercase;
   border-radius: 50px;
@@ -683,7 +678,7 @@ body {
   background-color: #FFFFFF;
   color: #000000;
   font-family: 'Poppins', sans-serif;
-  font-size: 16px;
+  font-size: 20px;
   border-radius: 4px;
   min-width: 300px;
 }
@@ -705,7 +700,7 @@ body {
   color: #FFFFFF;
   border: none;
   font-family: 'Poppins', sans-serif;
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 700;
   text-transform: uppercase;
   border-radius: 50px;
@@ -748,7 +743,7 @@ body {
   }
   
   .sub-headline-2 {
-    font-size: 16px;
+    font-size: 20px;
   }
   
   .purple-section {
@@ -763,7 +758,7 @@ body {
   }
   
   .purple-description {
-    font-size: 16px;
+    font-size: 20px;
     margin-bottom: 30px;
   }
   
@@ -808,7 +803,7 @@ body {
   .yellow-description,
   .yellow-description-2,
   .yellow-description-3 {
-    font-size: 16px;
+    font-size: 20px;
   }
   
   .yellow-email-section,
@@ -844,7 +839,7 @@ body {
   }
   
   .white-description {
-    font-size: 16px;
+    font-size: 20px;
   }
   
   .white-email-section {
@@ -936,7 +931,7 @@ body {
   }
   
   .sub-headline-2 {
-    font-size: 16px;
+    font-size: 20px;
   }
   
   .purple-section {
@@ -949,7 +944,7 @@ body {
   }
   
   .purple-description {
-    font-size: 16px;
+    font-size: 20px;
   }
   
   .email-section {
@@ -1105,7 +1100,7 @@ body {
   }
   
   .yellow-description {
-    font-size: 16px;
+    font-size: 20px;
   }
   
   .yellow-section-2 {
@@ -1117,7 +1112,7 @@ body {
   }
   
   .yellow-description-2 {
-    font-size: 16px;
+    font-size: 20px;
   }
   
   .yellow-section-3 {
@@ -1129,7 +1124,7 @@ body {
   }
   
   .yellow-description-3 {
-    font-size: 16px;
+    font-size: 20px;
   }
   
   .white-section {
@@ -1141,7 +1136,7 @@ body {
   }
   
   .white-description {
-    font-size: 16px;
+    font-size: 20px;
   }
 }
 

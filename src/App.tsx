@@ -37,18 +37,22 @@ function App() {
     setErrorMessage('');
     
     try {
-      const response = await fetch('http://localhost:8080/api/v1/newsletter/subscribe', {
+      const response = await fetch('https://bagr-email-service-production.up.railway.app/api/v1/email/newsletter', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ 
+          to: email,
+          subject: 'Welcome to BAGЯ - Your Beat Auction Journey Starts Here!',
+          content: 'Welcome to the BAGЯ community! You\'re now part of the exclusive group of producers who will revolutionize how beats are sold. Stay tuned for beta access and exclusive updates!'
+        }),
       });
 
       const data = await response.json();
 
       if (response.ok) {
-        alert(data.message || 'Welcome to the BAGЯ community! Check your email for our exclusive message.');
+        alert('Welcome to the BAGЯ community! Check your email for our exclusive message.');
         setEmail(''); // Clear the email field
       } else {
         setErrorMessage(data.message || 'Something went wrong. Please try again.');
@@ -97,14 +101,14 @@ function App() {
       <div className="main-content">
         {/* Hero Section */}
         <section id="hero" className="hero-section">
-          <h1 className="main-headline">BAG<span className="spinning-r">Я</span></h1>
+          <h1 className="main-headline">B<span className="letter-a">A</span><span className="letter-g">G</span><span className="spinning-r">Я</span></h1>
           <div className="sub-headline-container">
             <p className="sub-headline-1">
               <span><strong className="bold-text">bid </strong>live &nbsp;&nbsp;x<strong className="bold-text"> &nbsp;&nbsp;shop </strong>live &nbsp;&nbsp;x &nbsp;&nbsp;<strong className="bold-text">bank </strong>live&nbsp;</span>
             </p>
             <p className="sub-headline-break"><span><br /></span></p>
             <p className="sub-headline-2">
-              <span>where hip hop producers go live, drop a beat, n bag 💰</span>
+              <span>where hip hop producers go live, drop a beat, n get the bag💰</span>
             </p>
           </div>
         </section>

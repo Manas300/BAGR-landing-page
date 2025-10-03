@@ -13,11 +13,32 @@ const WhatsInItForMe: React.FC = () => {
           <div className="whats-in-it-for-me-content-text">
             <h4 className="whats-in-it-for-me-content-heading">live shopping = future of brands and retail.</h4>
             <div className="whats-in-it-for-me-content-description">
-              <p><span>• <strong>producers </strong>blow up quicker, bag money faster + scale without limits</span></p>
-              <p><span><br /></span></p>
-              <p><span>• <strong>artists </strong>tap in real-time, have no usage caps + full creative ctrl&nbsp;</span></p>
-              <p><span><br /></span></p>
-              <p><span>• <strong>fans</strong> go feral<strong>,</strong> watch, react + tip</span></p>
+              <div className="category-section">
+                <h5 className="category-heading">🎧 <strong>producers:</strong></h5>
+                <ul className="category-list">
+                  <li>blow up quicker</li>
+                  <li>bag money faster</li>
+                  <li>scale without limits</li>
+                </ul>
+              </div>
+              
+              <div className="category-section">
+                <h5 className="category-heading">🎤 <strong>artists:</strong></h5>
+                <ul className="category-list">
+                  <li>tap in real-time</li>
+                  <li>have no usage caps</li>
+                  <li>full creative ctrl</li>
+                </ul>
+              </div>
+              
+              <div className="category-section">
+                <h5 className="category-heading">🙌 <strong>fans:</strong></h5>
+                <ul className="category-list">
+                  <li>watch</li>
+                  <li>react</li>
+                  <li>tip</li>
+                </ul>
+              </div>
             </div>
           </div>
           <div className="whats-in-it-for-me-content-image">
